@@ -33,7 +33,7 @@ No Node/framework, Terraform, SSM, Amplify or Docker dependency.
 ## Cloud / Credentials
 
 Deployment target: NONE. AWS profile/authentication: NONE.
-Account 333438771545 and region ap-southeast-1 are fictional report context only.
+Account 111122223333 and region ap-southeast-1 are fictional report context only.
 No provider operations, credentials, secrets or spending. Existing unrelated
 runtime bindings are not used. GitHub repository access serves source/PR evidence
 only, never deployment. Pinned cloud install, repeated checks and binary reuse passed; see receipts.

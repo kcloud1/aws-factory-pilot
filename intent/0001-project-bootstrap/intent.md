@@ -40,7 +40,7 @@ M6 source is kcloud1/cloud-app-factory at
 Initialize relevant root contracts; install only core (AWS CLI 2.37.12 and gh
 2.102.0) in an isolated environment-owned prefix; build/test fictional reports;
 publish cloud evidence and one PR. Personal, public, no deployment and no spend.
-Account 333438771545 and region ap-southeast-1 are examples only.
+Account 111122223333 and region ap-southeast-1 are examples only.
 No AWS authentication/APIs/resources, IAM/OIDC, Terraform/SSM/Amplify, secrets,
 Cloudflare operations or changes to starter, awsops or shared factory.
 

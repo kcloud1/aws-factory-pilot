@@ -2,7 +2,7 @@
 
 Example data only. No AWS calls or executed remediations.
 
-Account example: 333438771545 · Region: ap-southeast-1 · Deployment: NONE
+Account example: 111122223333 · Region: ap-southeast-1 · Deployment: NONE
 
 Resources: 3 · Findings: 3 · Resources without findings: 1
 

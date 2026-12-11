@@ -1,6 +1,6 @@
 {
   "fictional": true,
-  "account_example": "333438771545",
+  "account_example": "111122223333",
   "region": "ap-southeast-1",
   "resources": [
     {"id": "demo-web", "service": "ec2", "encrypted": false, "public_access": false, "tags": {"Owner": "fictional-team"}},

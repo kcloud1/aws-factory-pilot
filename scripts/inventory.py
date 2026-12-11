@@ -10,7 +10,7 @@ DEFAULT_INPUT = Path(__file__).resolve().parents[1] / "data/inventory.json"
 def build_report(data):
     if not isinstance(data, dict) or data.get("fictional") is not True:
         raise ValueError("input must explicitly declare fictional=true")
-    if data.get("account_example") != "333438771545" or data.get("region") != "ap-southeast-1":
+    if data.get("account_example") != "111122223333" or data.get("region") != "ap-southeast-1":
         raise ValueError("only the approved example account and region are supported")
     resources = data.get("resources")
     if not isinstance(resources, list) or not resources:

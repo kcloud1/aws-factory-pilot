@@ -12,7 +12,7 @@ python3 -m unittest discover -s tests
 
 The standard-library demo reads only [fictional data](data/inventory.json).
 Every report labels data fictional and remediations planned; this is not a live
-account assessment or an executed remediation. Account 333438771545 and
+account assessment or an executed remediation. Account 111122223333 and
 ap-southeast-1 are examples only.
 
 ## Start here

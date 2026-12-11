@@ -32,7 +32,7 @@ only after the acceptance gates below pass. Retrieve shared factory read-only at
 
 No AWS credentials/authentication/API calls/resources/spend. No Terraform,
 SSM or Amplify installation/operation; no IAM/OIDC, DEV/PROD, provider release,
-Cloudflare, network/VPN changes or secret use. Examples are account 333438771545,
+Cloudflare, network/VPN changes or secret use. Examples are account 111122223333,
 region ap-southeast-1 only. No writes to repo-starter, awsops, factory-pilot or
 cloud-app-factory. GitHub publication is limited to this public-safe project.
 
